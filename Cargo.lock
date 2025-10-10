@@ -1055,6 +1055,7 @@ version = "0.1.0"
 dependencies = [
  "nannou",
  "nannou_egui",
+ "num-integer",
  "rand 0.9.2",
 ]
 
